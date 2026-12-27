@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   creator: "BetaBridge",
   publisher: "BetaBridge",
   alternates: {
-    canonical: "/"
+    canonical: "./"
   },
   robots: {
     index: true,
